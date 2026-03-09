@@ -1,0 +1,11 @@
+.next
+out
+node_modules
+*.pem
+.env.local
+.env.*.local
+.vscode
+.idea
+*.swp
+.DS_Store
+dist
